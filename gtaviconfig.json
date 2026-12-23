@@ -1,0 +1,28 @@
+[
+    {
+        "DisplayName": "Server Type",
+        "Category": "",
+        "Description": "1 LAN,2 Invite only, or 3 Public.",
+        "Keywords": "",
+        "FieldName": "ServerType",
+        "InputType": "number",
+        "IsFlagArgument": false,
+        "ParamFieldName": "ServerType",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "3",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Server Name",
+        "Category": "",
+        "Description": "name",
+        "Keywords": "",
+        "FieldName": "serverName",
+        "InputType": "text",
+        "IsFlagArgument": false,
+        "ParamFieldName": "serverName",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "[LN] Leonida MP",
+        "EnumValues": {}
+    }
+]
