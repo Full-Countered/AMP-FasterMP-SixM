@@ -35,6 +35,7 @@ Console.UserChatRegex=^(?<username>.+?): (?<message>.+)$
 Console.UserJoinRegex=^User (?<username>.+?) \((?<userid>-?\d+)\) connected from \[::ffff:(?<endpoint>.+?)\]$
 Console.UserLeaveRegex=^User (?<username>.+?) \((?<userid>-?\d+)\) disconnected\. Reason: (.+?)$
 
+Meta.AppConfigId=c15a1e32-076a-4220-93a9-ada087fa8ef5
 Meta.Author=Jami
 Meta.ConfigManifest=gtaviconfig.json
 Meta.MetaConfigManifest=gtavimetaconfig.json
