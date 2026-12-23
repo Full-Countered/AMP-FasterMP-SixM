@@ -11,7 +11,7 @@ App.CommandLineParameterDelimiter=
 App.CommandLineParameterFormat=-{0} "{1}"
 
 App.DisplayName=GTAVI
-App.ExecutableLinux=sixm-server
+App.ExecutableLinux=sixm-server/sixm-server
 App.ExecutableWin=
 
 App.ExitMethod=Kill
