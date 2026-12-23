@@ -6,7 +6,7 @@ App.ApplicationReadyMode=Regex
 
 App.BaseDirectory=./gtavi/
 
-App.CommandLineArgs={{$FormattedArgs}}
+App.CommandLineArgs=
 App.CommandLineParameterDelimiter=
 App.CommandLineParameterFormat=-{0} "{1}"
 
